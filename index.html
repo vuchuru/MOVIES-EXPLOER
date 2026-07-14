@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <h1>Movie Explorer</h1>
+        <p>Search for your favorite movies using the OMDb API.</p>
+
+        <form id="search-form" class="search-form">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Search for a movie..."
+            autocomplete="off"
+          />
+          <input
+            id="api-key-input"
+            type="text"
+            placeholder="OMDb API key (optional)"
+            autocomplete="off"
+          />
+          <button id="search-button" type="submit">Search</button>
+        </form>
+
+        <p id="status" class="status">Enter a movie title to begin.</p>
+      </section>
+
+      <section id="results" class="results" aria-live="polite"></section>
+
+      <section class="trailer-section">
+        <h2>Movie Trailer</h2>
+        <div id="trailer-container" class="trailer-container">
+          <p>Select a movie card to open a trailer search on YouTube.</p>
+        </div>
+      </section>
+
+      <section class="anime-section">
+        <h2>Anime Collection</h2>
+        <div id="anime-results" class="anime-results" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer-credit">
+      <p>© 2026 LIKESH VUCHURU. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
